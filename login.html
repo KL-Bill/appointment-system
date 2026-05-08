@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In – Tagum Medical City</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page">
+
+  <div class="login-split">
+
+    <!-- ===== LEFT PANEL ===== -->
+    <div class="login-left">
+      <a href="index.html" class="login-back">&#8592; Back to website</a>
+
+      <div class="login-brand">
+        <div class="login-logo"><img src="tmc_logo.png" alt="Tagum Medical City"></div>
+        <h1>Tagum Medical City</h1>
+        <p>Patient &amp; Staff Portal</p>
+      </div>
+
+      <div class="login-info">
+        <p>Access your appointments, manage patient schedules, and stay connected with your healthcare team — all in one place.</p>
+        <ul>
+          <li>&#10003; View and manage your appointments</li>
+          <li>&#10003; Doctor schedule &amp; patient overview</li>
+          <li>&#10003; Real-time appointment status updates</li>
+          <li>&#10003; Book new appointments anytime</li>
+        </ul>
+      </div>
+
+      <div class="login-contact">
+        <p>&#128205; Purok Rattan, Apokon, Tagum City, Davao del Norte 8100</p>
+        <p>&#128222; +63 933 204 7372</p>
+        <p>&#128336; Mon–Fri 8AM–5PM &nbsp;|&nbsp; ER Open 24/7</p>
+      </div>
+    </div>
+
+    <!-- ===== RIGHT PANEL ===== -->
+    <div class="login-right">
+      <div class="login-form-wrap" id="loginRoot">
+        <h2>Sign In</h2>
+        <p class="login-sub">Select your account type to continue.</p>
+
+        <!-- Tabs -->
+        <div class="login-tabs">
+          <button class="tab-btn active" data-tab="tab-patient">&#128100; Patient</button>
+          <button class="tab-btn" data-tab="tab-staff">&#128084; Staff / Doctor</button>
+        </div>
+
+        <!-- ---- Patient tab ---- -->
+        <div class="tab-pane active" id="tab-patient">
+          <form id="patientLoginForm" novalidate>
+            <div class="form-group">
+              <label for="patientEmail">Email Address</label>
+              <input
+                type="email"
+                id="patientEmail"
+                placeholder="Enter the email you used when booking"
+                autocomplete="email"
+              />
+              <span class="err" id="patientLoginErr"></span>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;font-size:1rem;margin-top:4px;">
+              Sign In as Patient
+            </button>
+          </form>
+          <p class="login-hint">
+            No appointment yet? <a href="appointment.html">Book one here</a>.
+          </p>
+          <div class="login-demo-note">
+            <strong>Demo tip:</strong> Load sample data from the Admin page first,
+            then log in with <code>juan@example.com</code>, <code>maria@example.com</code>,
+            or <code>pedro@example.com</code>.
+          </div>
+        </div>
+
+        <!-- ---- Staff tab ---- -->
+        <div class="tab-pane" id="tab-staff">
+          <form id="staffLoginForm" novalidate>
+            <div class="form-group">
+              <label for="staffUsername">Username</label>
+              <input
+                type="text"
+                id="staffUsername"
+                placeholder="Enter your username"
+                autocomplete="username"
+              />
+            </div>
+            <div class="form-group">
+              <label for="staffPassword">Password</label>
+              <input
+                type="password"
+                id="staffPassword"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+              />
+              <span class="err" id="staffLoginErr"></span>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;font-size:1rem;margin-top:4px;">
+              Sign In as Staff
+            </button>
+          </form>
+
+          <div class="demo-credentials">
+            <p class="demo-cred-title">Demo Accounts — click to fill</p>
+            <div class="demo-cred-grid">
+              <button class="demo-cred-item" data-fill-user="admin"     data-fill-pass="admin123">
+                <span class="demo-cred-role">Admin</span>
+                <code>admin / admin123</code>
+              </button>
+              <button class="demo-cred-item" data-fill-user="dr.reyes"  data-fill-pass="doc123">
+                <span class="demo-cred-role">Doctor</span>
+                <code>dr.reyes / doc123</code>
+              </button>
+              <button class="demo-cred-item" data-fill-user="dr.santos" data-fill-pass="doc123">
+                <span class="demo-cred-role">Doctor</span>
+                <code>dr.santos / doc123</code>
+              </button>
+              <button class="demo-cred-item" data-fill-user="dr.lim"    data-fill-pass="doc123">
+                <span class="demo-cred-role">Doctor</span>
+                <code>dr.lim / doc123</code>
+              </button>
+              <button class="demo-cred-item" data-fill-user="dr.gomez"  data-fill-pass="doc123">
+                <span class="demo-cred-role">Doctor</span>
+                <code>dr.gomez / doc123</code>
+              </button>
+              <button class="demo-cred-item" data-fill-user="dr.cruz"   data-fill-pass="doc123">
+                <span class="demo-cred-role">Doctor</span>
+                <code>dr.cruz / doc123</code>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

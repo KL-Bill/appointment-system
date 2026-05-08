@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tagum Medical City</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======= HEADER ======= -->
+  <header id="header">
+    <nav class="navbar">
+      <div class="nav-brand">
+        <img src="tmc_logo.png" alt="Tagum Medical City" class="nav-logo">
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="appointment.html">Book Appointment</a></li>
+        <li><a href="status.html">Check Status</a></li>
+        <li><a href="login.html">Portal Login</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ======= HERO ======= -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <span class="hero-badge">Serving Davao del Norte Since 2020</span>
+        <h1>Your Health is<br /><span class="highlight">Our Priority</span></h1>
+        <p>Tagum Medical City is the newest private hospital in Davao del Norte — offering advanced medical services to Tagum City and nearby communities with compassion and excellence.</p>
+        <div class="hero-actions">
+          <a href="appointment.html" class="btn btn-secondary">Book Appointment</a>
+          <a href="#about" class="btn btn-outline-white">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat">
+            <span class="hstat-num">Est. 2020</span>
+            <span class="hstat-label">Year Founded</span>
+          </div>
+          <div class="hstat-divider"></div>
+          <div class="hstat">
+            <span class="hstat-num">50+</span>
+            <span class="hstat-label">Specialist Doctors</span>
+          </div>
+          <div class="hstat-divider"></div>
+          <div class="hstat">
+            <span class="hstat-num">100</span>
+            <span class="hstat-label">Bed Capacity</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-float-card">
+          <div class="hfc-icon">🚨</div>
+          <div class="hfc-text">
+            <strong>24/7 Emergency Care</strong>
+            <span>Always ready to help</span>
+          </div>
+        </div>
+        <div class="hero-cross-wrap">
+          <div class="hero-ring hero-ring-1"></div>
+          <div class="hero-ring hero-ring-2"></div>
+          <div class="hero-cross">+</div>
+        </div>
+        <div class="hero-float-card">
+          <div class="hfc-icon">📅</div>
+          <div class="hfc-text">
+            <strong>Easy Appointment Booking</strong>
+            <span>Schedule your visit online</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">About Us</span>
+        <h2>Dedicated to Excellence in Healthcare</h2>
+        <p>Tagum Medical City is the newest private hospital in Davao del Norte, designed for a 100-bed capacity and proudly serving Tagum City and nearby communities.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-content">
+          <h3>Our Mission</h3>
+          <p>A transition from Bishop Joseph Regan Memorial Hospital, Tagum Medical City is now fully operational, providing advanced medical services with a compassionate, patient-centered approach for the communities of Davao del Norte.</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <span class="feature-check">✓</span>
+              <div>
+                <strong>Board-Certified Specialists</strong>
+                <p>All our doctors are highly qualified and experienced in their respective fields.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-check">✓</span>
+              <div>
+                <strong>Modern Medical Facilities</strong>
+                <p>Equipped with the latest technology for accurate diagnosis and effective treatment.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-check">✓</span>
+              <div>
+                <strong>Patient-First Approach</strong>
+                <p>Every decision we make is centered around the well-being of our patients.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="acard">
+            <span class="acard-icon">🏆</span>
+            <span class="acard-val">15+</span>
+            <span class="acard-label">Awards Won</span>
+          </div>
+          <div class="acard">
+            <span class="acard-icon">👨‍⚕️</span>
+            <span class="acard-val">50+</span>
+            <span class="acard-label">Specialist Doctors</span>
+          </div>
+          <div class="acard">
+            <span class="acard-icon">🏥</span>
+            <span class="acard-val">100</span>
+            <span class="acard-label">Bed Capacity</span>
+          </div>
+          <div class="acard">
+            <span class="acard-icon">⭐</span>
+            <span class="acard-val">4.9</span>
+            <span class="acard-label">Patient Rating</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SERVICES ======= -->
+  <section id="services" class="services section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Our Services</span>
+        <h2>Comprehensive Medical Departments</h2>
+        <p>We offer a wide range of medical services to meet all your healthcare needs.</p>
+      </div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ======= DOCTORS ======= -->
+  <section id="doctors" class="doctors section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Our Team</span>
+        <h2>Meet Our Expert Doctors</h2>
+        <p>Our team of experienced physicians is dedicated to providing you with the best medical care.</p>
+      </div>
+      <div class="doctors-grid" id="doctorsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ======= CTA STRIP ======= -->
+  <section class="cta-strip">
+    <div class="container">
+      <div class="cta-inner">
+        <div>
+          <h3>Ready to Schedule Your Visit?</h3>
+          <p>Book an appointment online in minutes and get a reference number instantly.</p>
+        </div>
+        <div class="cta-btns">
+          <a href="appointment.html" class="btn btn-secondary">Book Appointment</a>
+          <a href="status.html" class="btn btn-outline-white">Check Status</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT / FOOTER ======= -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-brand">
+          <div class="footer-logo">
+            <div class="logo-badge"><img src="tmc_logo.png" alt="Tagum Medical City"></div>
+          </div>
+          <p>The newest private hospital in Davao del Norte, serving Tagum City and nearby communities since 2020.</p>
+        </div>
+        <div class="contact-col">
+          <h4>Contact Information</h4>
+          <ul>
+            <li>📍 Purok Rattan, Apokon, Tagum City, Davao del Norte 8100</li>
+            <li>📞 +63 933 204 7372</li>
+            <li>✉️ info@tagummedicalcity.com</li>
+            <li>🕐 ER Open 24/7</li>
+          </ul>
+        </div>
+        <div class="contact-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#doctors">Our Doctors</a></li>
+            <li><a href="appointment.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div class="contact-col">
+          <h4>OPD Hours</h4>
+          <ul>
+            <li>Mon – Fri: 8:00 AM – 5:00 PM</li>
+            <li>Saturday: 8:00 AM – 12:00 PM</li>
+            <li>Sunday: Closed (ER open 24/7)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2024 Tagum Medical City Demo &mdash; This is a demo website. All data is stored locally in your browser only. No real patient data is collected or transmitted.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

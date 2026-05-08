@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal – Tagum Medical City</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="portal-page">
+
+  <!-- ===== PORTAL TOP BAR ===== -->
+  <header class="portal-topbar">
+    <div class="portal-topbar-inner">
+      <a href="index.html" class="portal-brand">
+        <div class="logo-badge"><img src="tmc_logo.png" alt="Tagum Medical City"></div>
+        <div class="brand-text">
+          <span class="brand-sub brand-sub--light">Patient &amp; Staff Portal</span>
+        </div>
+      </a>
+      <div class="portal-user">
+        <div class="portal-user-info">
+          <span class="portal-user-name" id="portalUserName">Loading…</span>
+          <span class="portal-user-role" id="portalUserRole"></span>
+        </div>
+        <button class="btn btn-outline-white btn-sm" id="logoutBtn">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="portal-main">
+    <div class="container">
+      <div id="portalRoot">
+        <div class="portal-loading">
+          <span>⏳</span>
+          <p>Loading your dashboard…</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="portal-footer">
+    <div class="container">
+      <p>
+        Tagum Medical City &mdash; Patient &amp; Staff Portal &nbsp;|&nbsp;
+        Demo only. Data stored locally in browser. &nbsp;|&nbsp;
+        <a href="index.html">Back to main website</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
